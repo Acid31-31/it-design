@@ -479,6 +479,10 @@ body.has-chooser .programs .card {
     display: none;
 }
 
+body.has-chooser .programs #programm-mietverwaltung {
+    display: flex;
+}
+
 body.has-chooser .programs .card.is-shown {
     display: flex;
 }
@@ -499,7 +503,7 @@ body.has-chooser .programs .card.is-shown {
     grid-template-areas:
         "rohr dok material"
         "zeitstempel holiday kunde1"
-        "kunde2 individuell .";
+        "kunde2 individuell miet";
     gap: 16px;
     align-items: stretch;
 }
@@ -534,6 +538,35 @@ body.has-chooser .programs .card.is-shown {
 
 #programm-kunde-x02 {
     grid-area: kunde2;
+}
+
+#programm-mietverwaltung {
+    grid-area: miet;
+}
+
+.footer-column a.quick-tile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+    padding: 12px;
+    border: 1px solid #24415c;
+    border-radius: 10px;
+    background: linear-gradient(145deg, #091827, #06101b);
+    color: #f1f6fc;
+    font-size: 14px;
+}
+
+.footer-column a.quick-tile .card-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 16px;
+    flex: none;
+}
+
+.footer-column a.quick-tile strong,
+.footer-column a.quick-tile .card-subtitle {
+    display: block;
 }
 
 .program-preview-video {
