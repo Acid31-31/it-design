@@ -23,7 +23,11 @@
         .feature-grid .card p { color: #adbdcc; font-size: 15px; }
         .steps { display: grid; gap: 10px; margin-top: 8px; }
         .steps li { color: #c3ced9; padding-left: 4px; }
-        #betriebskostenabrechnung { scroll-margin-top: 96px; }
+        #betriebskostenabrechnung,
+        #lizenz,
+        #demo,
+        #updates,
+        #download { scroll-margin-top: 96px; }
         .page-nav { display: flex; flex-wrap: wrap; gap: 18px; margin: 0 24px; }
         .page-nav a { color: #f1f6fc; font-weight: bold; }
         @media (max-width: 800px) {
@@ -104,19 +108,29 @@
         </ol>
     </section>
 
-    <section class="block">
+    <section class="block" id="download">
         <h2>Download</h2>
         <p>Version 1.0.47. Die Zip-Datei enthält das Installationsprogramm.</p>
         <p><a class="button" href="MietVerwaltung-Pro-1.0.47.zip">MietVerwaltung Pro 1.0.47 herunterladen</a></p>
     </section>
 </main>
 <footer>
-    <div class="container copyright">
-        <a href="/impressum.html">Impressum</a>
-        ·
-        <a href="/datenschutz.html">Datenschutz</a>
-        · © 2026 IT Designs
+    <div class="container footer-grid">
+        <div class="footer-column">
+            <h3>Schnellzugriff</h3>
+            <a href="#betriebskostenabrechnung">Betriebskostenabrechnung</a>
+            <a href="#lizenz">Lizenzverwaltung</a>
+            <a href="#demo">Demo ohne Schlüssel</a>
+            <a href="#updates">Updates</a>
+            <a href="#download">Download</a>
+        </div>
+        <div class="footer-column">
+            <h3>Rechtliches</h3>
+            <a href="/impressum.html">Impressum</a>
+            <a href="/datenschutz.html">Datenschutz</a>
+        </div>
     </div>
+    <div class="container copyright">© 2026 IT Designs</div>
 </footer>
 </body>
 </html>
