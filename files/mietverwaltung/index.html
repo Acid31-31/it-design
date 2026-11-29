@@ -3,9 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MietVerwaltung Pro – IT Designs</title>
+    <title>MietVerwaltung Pro 1.0.47 – IT Designs</title>
+    <meta name="description" content="MietVerwaltung Pro 1.0.47 rechnet Betriebskosten auf dem eigenen Windows-PC ab. Demo ohne Schlüssel, Lizenzserver mit Admin-Tool und Updates nach Bestätigung.">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/styles.css?v=7">
+    <style>
+        #inhalt { padding: 48px 0 72px; }
+        .lead { color: #b5c3d2; font-size: 18px; max-width: 720px; margin: 12px 0 28px; }
+        .meta { color: var(--muted); margin: 14px 0 0; }
+        .block { margin-top: 56px; }
+        .block h2 { font-size: 28px; letter-spacing: -0.4px; margin-bottom: 10px; }
+        .block > p { color: #b5c3d2; max-width: 760px; margin-bottom: 22px; }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+        }
+        .feature-grid .card h3 { margin-bottom: 8px; }
+        .feature-grid .card p { color: #adbdcc; font-size: 15px; }
+        .steps { display: grid; gap: 10px; margin-top: 8px; }
+        .steps li { color: #c3ced9; padding-left: 4px; }
+        @media (max-width: 800px) {
+            .feature-grid { grid-template-columns: 1fr; }
+        }
+    </style>
 </head>
 <body>
 <header>
@@ -17,9 +38,78 @@
     </div>
 </header>
 <main class="container" id="inhalt">
+    <p class="eyebrow">Windows · Version 1.0.47</p>
     <h1>MietVerwaltung Pro</h1>
-    <p>Version 1.0.47, 95 MB.</p>
+    <p class="lead">Betriebskostenabrechnung auf dem eigenen PC. Sie verwalten Immobilien, Wohnungen, Mieter, Belege und Zähler. Die Abrechnung entsteht erst, wenn Sie sie prüfen. Die Daten bleiben auf diesem Rechner. Es gibt kein Cloud-Konto für die Abrechnung.</p>
     <p><a class="button" href="MietVerwaltung-Pro-1.0.47.zip">MietVerwaltung Pro 1.0.47 herunterladen</a></p>
+    <p class="meta">Installer, 95 MB. Windows. Ohne Lizenzschlüssel startet die Demo.</p>
+
+    <section class="block" id="abrechnung">
+        <h2>Betriebskostenabrechnung</h2>
+        <p>Für jedes Haus erfassen Sie Wohnungen, Mietverhältnisse und die monatlichen Vorauszahlungen. Belege ordnen Sie der Immobilie, der Wohnung und der Kostenart zu. Zählerstände ergänzen Sie, vorhandene Werte werden nicht überschrieben.</p>
+        <div class="feature-grid">
+            <article class="card">
+                <h3>Verteilen</h3>
+                <p>Die Kosten eines Hauses werden auf die Mietzeiträume verteilt. Die Abrechnung zeigt den Kostenanteil, die gezahlten Vorauszahlungen und den Saldo, also Nachzahlung oder Guthaben. Jede Zeile nennt, wonach verteilt wurde. Fehlende Werte bleiben unverteilt und werden nicht geschätzt.</p>
+            </article>
+            <article class="card">
+                <h3>Prüfen und ausgeben</h3>
+                <p>Sie bereiten die Abrechnung vor und prüfen sie. PDF und Excel kommen aus dieser geprüften Ansicht. Erst wenn Sie abschließen, wird der Stand festgehalten. Nichts wird still im Hintergrund neu gerechnet.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="block" id="lizenz">
+        <h2>Lizenzverwaltung</h2>
+        <p>Der Lizenzserver führt jeden PC genau einmal. Gespeichert werden das letzte Anmeldedatum, die IP-Adresse und die Programmversion. Das Admin-Tool zeigt diese PCs. Einträge ohne Aktivität seit 30 Tagen verschwinden aus der Anzeige.</p>
+        <div class="feature-grid">
+            <article class="card">
+                <h3>Server</h3>
+                <p>Jede Anmeldung aktualisiert denselben Eintrag zur Rechner-ID. Es entsteht keine zweite Zeile für denselben PC. Abrechnungsdaten gehen nicht an den Server, nur die Anmeldung des Rechners.</p>
+            </article>
+            <article class="card">
+                <h3>Admin-Tool</h3>
+                <p>In der Verwaltung sehen Sie, welcher PC sich zuletzt angemeldet hat, mit Datum, Adresse und Version. Ein bestätigter Lizenzschlüssel schaltet die Vollversion für genau diesen PC frei.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="block" id="demo">
+        <h2>Demo ohne Schlüssel</h2>
+        <p>Ohne Lizenzschlüssel läuft das Programm als Demo, nicht als Vollversion. Die Testzeit beträgt 30 Tage. Das Fenster zeigt, wie viele Tage bleiben und bis wann die Testzeit gilt. Eine Demo bleibt eine Demo, bis der passende Schlüssel für diesen PC angenommen wurde.</p>
+    </section>
+
+    <section class="block" id="updates">
+        <h2>Updates</h2>
+        <p>Beim Start prüft das Programm nur, ob eine neuere Version vorliegt. Nichts wird heruntergeladen und nichts wird installiert, bevor Sie mit Ja bestätigen. Nein bricht den Start nicht ab. Nach dem Ja sehen Sie den Fortschritt: Prozent, Geschwindigkeit, Restzeit und Größe. Ist eine Datei noch gesperrt, wird sie umbenannt und ersetzt. Gelingt das nicht, lautet der Hinweis: Programm bitte schließen, dann nochmal versuchen.</p>
+    </section>
+
+    <section class="block" id="inhalt-programm">
+        <h2>Was Sie im Programm sehen</h2>
+        <p>Die Oberfläche ist in diese Bereiche geteilt:</p>
+        <ol class="steps">
+            <li>Dashboard mit den Kennzahlen des gewählten Abrechnungsjahres</li>
+            <li>Immobilien, Wohnungen und Mieter</li>
+            <li>Belege, Zähler und Betriebskosten</li>
+            <li>Konto: Kontoauszug als CAMT oder CSV, ohne Bank-PIN und ohne Verbindung zur Bank</li>
+            <li>Abrechnungen, erst als Vorschau, fest erst nach dem Abschließen</li>
+            <li>Assistent, der den nächsten Schritt erklärt. Er startet nicht von allein.</li>
+        </ol>
+    </section>
+
+    <section class="block">
+        <h2>Download</h2>
+        <p>Version 1.0.47. Die Zip-Datei enthält das Installationsprogramm.</p>
+        <p><a class="button" href="MietVerwaltung-Pro-1.0.47.zip">MietVerwaltung Pro 1.0.47 herunterladen</a></p>
+    </section>
 </main>
+<footer>
+    <div class="container copyright">
+        <a href="/impressum.html">Impressum</a>
+        ·
+        <a href="/datenschutz.html">Datenschutz</a>
+        · © 2026 IT Designs
+    </div>
+</footer>
 </body>
 </html>
