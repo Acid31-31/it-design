@@ -30,6 +30,10 @@
         #download { scroll-margin-top: 96px; }
         .page-nav { display: flex; flex-wrap: wrap; gap: 18px; margin: 0 24px; }
         .page-nav a { color: #f1f6fc; font-weight: bold; }
+        .shots { display: grid; gap: 28px; margin: 8px 0 28px; }
+        .shots figure { margin: 0; }
+        .shots img { width: 100%; height: auto; display: block; border: 1px solid #24415c; border-radius: 12px; }
+        .shots figcaption { color: #adbdcc; margin-top: 8px; font-size: 14px; }
         @media (max-width: 800px) {
             .feature-grid { grid-template-columns: 1fr; }
         }
@@ -97,6 +101,21 @@
 
     <section class="block" id="inhalt-programm">
         <h2>Was Sie im Programm sehen</h2>
+        <p>Die Bilder zeigen die mitgelieferten Beispieldaten. Es ist kein echter Bestand.</p>
+        <div class="shots">
+            <figure>
+                <img src="images/uebersicht.png" alt="Übersicht der MietVerwaltung Pro mit Beispieldaten">
+                <figcaption>Übersicht: Gebäude, Wohnungen und Mieteingänge der Beispieldaten.</figcaption>
+            </figure>
+            <figure>
+                <img src="images/abrechnung.png" alt="Betriebskostenabrechnung 2025 mit Beispielmietern">
+                <figcaption>Betriebskostenabrechnung 2025. Die Mieter sind Beispiele. Abgeschlossen ist noch nichts.</figcaption>
+            </figure>
+            <figure>
+                <img src="images/einstellungen.png" alt="Einstellungen mit Update und Abrechnungsjahr">
+                <figcaption>Einstellungen: Update und das Abrechnungsjahr.</figcaption>
+            </figure>
+        </div>
         <p>Die Oberfläche ist in diese Bereiche geteilt:</p>
         <ol class="steps">
             <li>Dashboard mit den Kennzahlen des gewählten Abrechnungsjahres</li>
