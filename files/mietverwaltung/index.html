@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MietVerwaltung Pro 1.0.47 – IT Designs</title>
-    <meta name="description" content="MietVerwaltung Pro 1.0.47 rechnet Betriebskosten auf dem eigenen Windows-PC ab. Demo ohne Schlüssel, Lizenzserver mit Admin-Tool und Updates nach Bestätigung.">
+    <meta name="description" content="MietVerwaltung Pro rechnet Betriebskosten auf dem eigenen Windows-PC ab. Immobilien, Wohnungen, Mieter und die fertige Abrechnung als PDF.">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/css/styles.css?v=7">
     <style>
@@ -24,9 +24,6 @@
         .steps { display: grid; gap: 10px; margin-top: 8px; }
         .steps li { color: #c3ced9; padding-left: 4px; }
         #betriebskostenabrechnung,
-        #lizenz,
-        #demo,
-        #updates,
         #download { scroll-margin-top: 96px; }
         .page-nav { display: flex; flex-wrap: wrap; gap: 18px; margin: 0 24px; }
         .page-nav a { color: #f1f6fc; font-weight: bold; }
@@ -56,12 +53,12 @@
     <h1>MietVerwaltung Pro</h1>
     <p class="lead">Betriebskostenabrechnung auf dem eigenen PC. Sie verwalten Immobilien, Wohnungen, Mieter, Belege und Zähler. Die Abrechnung entsteht erst, wenn Sie sie prüfen. Die Daten bleiben auf diesem Rechner. Es gibt kein Cloud-Konto für die Abrechnung.</p>
     <p><a class="button" href="MietVerwaltung-Pro-1.0.47.zip">MietVerwaltung Pro 1.0.47 herunterladen</a></p>
-    <p class="meta">Installer, 95 MB. Windows. Ohne Lizenzschlüssel startet die Demo.</p>
+    <p class="meta">Installer, 95 MB. Windows.</p>
     <p><a href="#betriebskostenabrechnung">Direkt zur Betriebskostenabrechnung</a></p>
 
     <section class="block" id="betriebskostenabrechnung">
         <h2>Betriebskostenabrechnung</h2>
-        <p>Für jedes Haus erfassen Sie Wohnungen, Mietverhältnisse und die monatlichen Vorauszahlungen. Belege ordnen Sie der Immobilie, der Wohnung und der Kostenart zu. Ein gescanntes Dokument wird gelesen. Lieferant, Betrag und Kostenart setzt die Erkennung als Vorschlag. Übernehmen und Speichern legt den Beleg ab. Zählerstände ergänzen Sie, vorhandene Werte werden nicht überschrieben.</p>
+        <p>Für jedes Haus erfassen Sie Wohnungen, Mietverhältnisse und die monatlichen Vorauszahlungen. Belege und gescannte Dokumente werden der Immobilie, der Wohnung und der Kostenart zugeordnet. Zählerstände ergänzen Sie, vorhandene Werte werden nicht überschrieben.</p>
         <div class="feature-grid">
             <article class="card">
                 <h3>Verteilen</h3>
@@ -72,31 +69,6 @@
                 <p>Sie bereiten die Abrechnung vor und prüfen sie. PDF und Excel kommen aus dieser geprüften Ansicht. Erst wenn Sie abschließen, wird der Stand festgehalten. Nichts wird still im Hintergrund neu gerechnet.</p>
             </article>
         </div>
-    </section>
-
-    <section class="block" id="lizenz">
-        <h2>Lizenzverwaltung</h2>
-        <p>Der Lizenzserver führt jeden PC genau einmal. Gespeichert werden das letzte Anmeldedatum, die IP-Adresse und die Programmversion. Das Admin-Tool zeigt diese PCs. Einträge ohne Aktivität seit 30 Tagen verschwinden aus der Anzeige.</p>
-        <div class="feature-grid">
-            <article class="card">
-                <h3>Server</h3>
-                <p>Jede Anmeldung aktualisiert denselben Eintrag zur Rechner-ID. Es entsteht keine zweite Zeile für denselben PC. Abrechnungsdaten gehen nicht an den Server, nur die Anmeldung des Rechners.</p>
-            </article>
-            <article class="card">
-                <h3>Admin-Tool</h3>
-                <p>In der Verwaltung sehen Sie, welcher PC sich zuletzt angemeldet hat, mit Datum, Adresse und Version. Ein bestätigter Lizenzschlüssel schaltet die Vollversion für genau diesen PC frei.</p>
-            </article>
-        </div>
-    </section>
-
-    <section class="block" id="demo">
-        <h2>Demo ohne Schlüssel</h2>
-        <p>Ohne Lizenzschlüssel läuft das Programm als Demo, nicht als Vollversion. Die Testzeit beträgt 30 Tage. Das Fenster zeigt, wie viele Tage bleiben und bis wann die Testzeit gilt. Eine Demo bleibt eine Demo, bis der passende Schlüssel für diesen PC angenommen wurde.</p>
-    </section>
-
-    <section class="block" id="updates">
-        <h2>Updates</h2>
-        <p>Beim Start prüft das Programm nur, ob eine neuere Version vorliegt. Nichts wird heruntergeladen und nichts wird installiert, bevor Sie mit Ja bestätigen. Nein bricht den Start nicht ab. Nach dem Ja sehen Sie den Fortschritt: Prozent, Geschwindigkeit, Restzeit und Größe. Ist eine Datei noch gesperrt, wird sie umbenannt und ersetzt. Gelingt das nicht, lautet der Hinweis: Programm bitte schließen, dann nochmal versuchen.</p>
     </section>
 
     <section class="block" id="inhalt-programm">
@@ -111,19 +83,14 @@
                 <img src="images/abrechnung.png" alt="Betriebskostenabrechnung 2025 mit Beispielmietern">
                 <figcaption>Betriebskostenabrechnung 2025. Die Mieter sind Beispiele. Abgeschlossen ist noch nichts.</figcaption>
             </figure>
-            <figure>
-                <img src="images/einstellungen.png" alt="Einstellungen mit Update und Abrechnungsjahr">
-                <figcaption>Einstellungen: Update und das Abrechnungsjahr.</figcaption>
-            </figure>
         </div>
         <p>Die Oberfläche ist in diese Bereiche geteilt:</p>
         <ol class="steps">
-            <li>Dashboard mit den Kennzahlen des gewählten Abrechnungsjahres</li>
+            <li>Übersicht mit den Kennzahlen des Abrechnungsjahres</li>
             <li>Immobilien, Wohnungen und Mieter</li>
             <li>Belege, Zähler und Betriebskosten</li>
-            <li>Konto: Kontoauszug als CAMT oder CSV, ohne Bank-PIN und ohne Verbindung zur Bank</li>
-            <li>Abrechnungen, erst als Vorschau, fest erst nach dem Abschließen</li>
-            <li>Assistent, der den nächsten Schritt erklärt. Er startet nicht von allein.</li>
+            <li>Mieteingänge zu den Wohnungen</li>
+            <li>Abrechnung als PDF</li>
         </ol>
     </section>
 
@@ -138,9 +105,6 @@
         <div class="footer-column">
             <h3>Schnellzugriff</h3>
             <a href="#betriebskostenabrechnung">Betriebskostenabrechnung</a>
-            <a href="#lizenz">Lizenzverwaltung</a>
-            <a href="#demo">Demo ohne Schlüssel</a>
-            <a href="#updates">Updates</a>
             <a href="#download">Download</a>
         </div>
         <div class="footer-column">
