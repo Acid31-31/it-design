@@ -213,6 +213,40 @@ nav a[aria-current="page"] {
     font-size: 13px;
 }
 
+.downloads-band {
+    margin: 0;
+    padding: 28px 0 34px;
+    border-bottom: 1px solid rgba(90, 130, 170, 0.28);
+    background:
+        linear-gradient(180deg, rgba(18, 52, 78, 0.55), rgba(7, 19, 33, 0.92)),
+        var(--bg2);
+}
+
+.downloads-panel {
+    padding: 22px 24px 26px;
+    border: 1px solid rgba(90, 130, 170, 0.35);
+    border-radius: 18px;
+    background: linear-gradient(145deg, rgba(13, 32, 51, 0.95), rgba(6, 16, 27, 0.98));
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);
+}
+
+.downloads-panel .section-heading {
+    margin-bottom: 18px;
+}
+
+.downloads-panel .section-heading h2 {
+    margin-bottom: 0;
+    font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+}
+
+.downloads-buttons {
+    justify-content: center;
+}
+
+.downloads-panel .download-meta {
+    text-align: center;
+}
+
 /* =========================
    HERO
 ========================= */
