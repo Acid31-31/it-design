@@ -194,6 +194,21 @@ nav a[aria-current="page"] {
     border-color: var(--blue);
 }
 
+.button-download {
+    border-color: #2f6b45;
+    background: linear-gradient(135deg, #3a8556, #2f6b45);
+}
+
+.button-download:hover {
+    box-shadow: 0 10px 30px rgba(47, 107, 69, 0.35);
+}
+
+.download-meta {
+    margin: 12px 0 0;
+    color: var(--muted, #9aa7b5);
+    font-size: 13px;
+}
+
 /* =========================
    HERO
 ========================= */
