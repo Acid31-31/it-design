@@ -570,10 +570,6 @@ body.has-chooser .programs .card {
     display: none;
 }
 
-body.has-chooser .programs #programm-mietverwaltung {
-    display: flex;
-}
-
 body.has-chooser .programs .card.is-shown {
     display: flex;
 }
@@ -1480,7 +1476,8 @@ footer {
             "holiday"
             "kunde1"
             "kunde2"
-            "individuell";
+            "individuell"
+            "miet";
     }
 
     .footer-grid {

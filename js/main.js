@@ -100,6 +100,7 @@
             "programm-material": "Blechlager: frei, reserviert, nachbestellen",
             "programm-zeitstempel": "Zeiten direkt in die Excel",
             "programm-holiday": "Was der Urlaub wirklich kostet",
+            "programm-mietverwaltung": "Betriebskosten lokal abrechnen",
             "programm-individuell": "Ein Programm für genau Ihren Ablauf"
         };
         document.body.classList.add("has-chooser");
