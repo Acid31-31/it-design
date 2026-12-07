@@ -1,10 +1,10 @@
 {
-    "version":  "1.0.77",
-    "datei":  "MietVerwaltung-Pro-1.0.77-setup.zip",
+    "version":  "1.0.78",
+    "datei":  "MietVerwaltung-Pro-1.0.78-setup.zip",
     "ready":  true,
-    "hinweis":  "1.0.77: Windows-Internetsperre (MotW) wird bei Installation entfernt; ENTSPERREN.cmd im Download.",
-    "downloadUrl":  "https://github.com/Acid31-31/it-design/releases/download/mietverwaltung-1.0.77/MietVerwaltung-Pro-1.0.77-setup.zip",
-    "note":  "1.0.77: Windows-Internetsperre (MotW) wird bei Installation entfernt; ENTSPERREN.cmd im Download.",
-    "bytes":  109446342,
-    "sha256":  "6FA189F512A00638311597874AFE8C37B66D2CB18F240CD3493574A6941ADC83"
+    "hinweis":  "1.0.78: Website-Installer repariert — Installieren.exe liegt wieder neben den Programmdateien.",
+    "downloadUrl":  "https://github.com/Acid31-31/it-design/releases/download/mietverwaltung-1.0.78/MietVerwaltung-Pro-1.0.78-setup.zip",
+    "note":  "1.0.78: Website-Installer repariert — Installieren.exe liegt wieder neben den Programmdateien.",
+    "bytes":  109439432,
+    "sha256":  "36FEACDD2CBBC5A9F0A1985DDAD335F7BEBE235BE5B3A83637A900C5A601B109"
 }
