@@ -1,10 +1,10 @@
 {
-    "version":  "1.0.79",
-    "datei":  "MietVerwaltung-Pro-1.0.79-setup.zip",
+    "version":  "1.0.80",
+    "datei":  "MietVerwaltung-Pro-1.0.80-setup.zip",
     "ready":  true,
-    "hinweis":  "1.0.79: Login bei Installation Pflicht; Listeneintrag erst nach Installation; Geister durch Update-Checks verhindert.",
-    "downloadUrl":  "https://github.com/Acid31-31/it-design/releases/download/mietverwaltung-1.0.79/MietVerwaltung-Pro-1.0.79-setup.zip",
-    "note":  "1.0.79: Login bei Installation Pflicht; Listeneintrag erst nach Installation; Geister durch Update-Checks verhindert.",
-    "bytes":  109439476,
-    "sha256":  "3061732445FC60088C0B3D160027F103C294BF3AC260F788F7E09E7413C623EB"
+    "hinweis":  "1.0.80: Setup wie DOK-V01 (Urheberrecht/Lizenz), lesbare Farben, Login-Hinweis direkt unter dem Feld.",
+    "downloadUrl":  "https://github.com/Acid31-31/it-design/releases/download/mietverwaltung-1.0.80/MietVerwaltung-Pro-1.0.80-setup.zip",
+    "note":  "1.0.80: Setup wie DOK-V01 (Urheberrecht/Lizenz), lesbare Farben, Login-Hinweis direkt unter dem Feld.",
+    "bytes":  109443245,
+    "sha256":  "4D93341F3C538D46C25E1C59FE847E10628C781317B4BC9391C62C75359EF844"
 }
