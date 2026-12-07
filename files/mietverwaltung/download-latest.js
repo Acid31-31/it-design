@@ -76,7 +76,7 @@
         "Aktuell: " +
         offer.version +
         (mb ? " · ca. " + mb + " MB" : "") +
-        " · Zip komplett entpacken, dann Installieren.exe starten";
+        " · ENTSPERREN.cmd, dann Installieren.exe";
     }
 
     var detail = document.getElementById("download-detail");
@@ -86,7 +86,7 @@
         offer.version +
         "</strong>" +
         (offer.note ? " — " + offer.note : "") +
-        ". Zip vollständig entpacken, danach <strong>Installieren.exe</strong> starten (nicht nur einzelne Dateien herauskopieren).";
+        ". Zip vollständig entpacken, danach zuerst <strong>ENTSPERREN.cmd</strong>, dann <strong>Installieren.exe</strong>.";
     }
 
     var dlMeta = document.getElementById("download-meta-dl");
