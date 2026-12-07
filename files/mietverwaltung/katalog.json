@@ -1,10 +1,10 @@
 {
-    "version":  "1.0.78",
-    "datei":  "MietVerwaltung-Pro-1.0.78-setup.zip",
+    "version":  "1.0.79",
+    "datei":  "MietVerwaltung-Pro-1.0.79-setup.zip",
     "ready":  true,
-    "hinweis":  "1.0.78: Website-Installer repariert — Installieren.exe liegt wieder neben den Programmdateien.",
-    "downloadUrl":  "https://github.com/Acid31-31/it-design/releases/download/mietverwaltung-1.0.78/MietVerwaltung-Pro-1.0.78-setup.zip",
-    "note":  "1.0.78: Website-Installer repariert — Installieren.exe liegt wieder neben den Programmdateien.",
-    "bytes":  109439432,
-    "sha256":  "36FEACDD2CBBC5A9F0A1985DDAD335F7BEBE235BE5B3A83637A900C5A601B109"
+    "hinweis":  "1.0.79: Login bei Installation Pflicht; Listeneintrag erst nach Installation; Geister durch Update-Checks verhindert.",
+    "downloadUrl":  "https://github.com/Acid31-31/it-design/releases/download/mietverwaltung-1.0.79/MietVerwaltung-Pro-1.0.79-setup.zip",
+    "note":  "1.0.79: Login bei Installation Pflicht; Listeneintrag erst nach Installation; Geister durch Update-Checks verhindert.",
+    "bytes":  109439476,
+    "sha256":  "3061732445FC60088C0B3D160027F103C294BF3AC260F788F7E09E7413C623EB"
 }
