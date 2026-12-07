@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MietVerwaltung Pro 1.0.58 – IT Designs</title>
+    <title>MietVerwaltung Pro – IT Designs</title>
     <meta name="description" content="MietVerwaltung Pro rechnet Betriebskosten auf dem eigenen Windows-PC ab. Immobilien, Wohnungen, Mieter und die fertige Abrechnung als PDF.">
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
@@ -51,11 +51,11 @@
     </div>
 </header>
 <main class="container" id="inhalt">
-    <p class="eyebrow">Windows · Version 1.0.58</p>
+    <p class="eyebrow" id="version-eyebrow">Windows · aktuelle Version</p>
     <h1>MietVerwaltung Pro</h1>
     <p class="lead">Betriebskostenabrechnung auf dem eigenen PC. Sie verwalten Immobilien, Wohnungen, Mieter, Belege und Zähler. Die Abrechnung entsteht erst, wenn Sie sie prüfen. Die Daten bleiben auf diesem Rechner. Es gibt kein Cloud-Konto für die Abrechnung.</p>
-    <p><a class="button" href="MietVerwaltung-Pro-1.0.58-setup-20261204-2040.zip?v=20261204-2040">MietVerwaltung Pro 1.0.58 herunterladen</a></p>
-    <p class="meta">Nach dem Entpacken: Installieren.exe, Deinstallieren.exe und der Ordner Programm. Windows.</p>
+    <p><a class="button" id="download-btn" href="#">MietVerwaltung Pro herunterladen</a></p>
+    <p class="meta" id="download-meta">Version wird vom Lizenzserver geladen …</p>
     <p><a href="#betriebskostenabrechnung">Direkt zur Betriebskostenabrechnung</a></p>
 
     <section class="block" id="betriebskostenabrechnung">
@@ -69,6 +69,10 @@
             <article class="card">
                 <h3>Prüfen und ausgeben</h3>
                 <p>Sie bereiten die Abrechnung vor und prüfen sie. PDF und Excel kommen aus dieser geprüften Ansicht. Erst wenn Sie abschließen, wird der Stand festgehalten. Nichts wird still im Hintergrund neu gerechnet.</p>
+            </article>
+            <article class="card">
+                <h3>Freigabe</h3>
+                <p>Die Lizenz-Freischaltung läuft über denselben Lizenzserver wie bei DocV01. In der Verwaltung erscheint der Status Freigeschaltet, Demo oder Gesperrt. Updates holt das Programm beim Start vom Hausserver.</p>
             </article>
         </div>
     </section>
@@ -98,8 +102,8 @@
 
     <section class="block" id="download">
         <h2>Download</h2>
-        <p>Version 1.0.58. Nach dem Entpacken nur <strong>Installieren.exe</strong>, <strong>Deinstallieren.exe</strong> und der Ordner <strong>Programm</strong>.</p>
-        <p><a class="button" href="MietVerwaltung-Pro-1.0.58-setup-20261204-2040.zip?v=20261204-2040">MietVerwaltung Pro 1.0.58 herunterladen</a></p>
+        <p id="download-detail">Die Schaltfläche zeigt immer die neueste Version aus dem Update-Katalog des Lizenzservers.</p>
+        <p><a class="button" id="download-btn-2" href="#">MietVerwaltung Pro herunterladen</a></p>
     </section>
 </main>
 <footer>
@@ -117,5 +121,6 @@
     </div>
     <div class="container copyright">© 2026 IT Designs</div>
 </footer>
+<script src="download-latest.js?v=76"></script>
 </body>
 </html>
